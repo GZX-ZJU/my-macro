@@ -1,0 +1,19 @@
+{
+  "name": "示例宏 - 复制粘贴循环",
+  "loops": 3,
+  "jitter_default": {
+    "delay_ms": 50,
+    "coord_px": 3,
+    "duration_ms": 30
+  },
+  "steps": [
+    {"type": "mouse", "action": "click", "x": 100, "y": 200, "button": "left", "clicks": 1, "amount": 0, "delay": 200, "jitter": {"delay_ms": 50, "coord_px": 3, "duration_ms": 30}},
+    {"type": "wait", "duration": 500, "delay": 0, "jitter": {"delay_ms": 50, "coord_px": 0, "duration_ms": 30}},
+    {"type": "key", "action": "combo", "keys": ["ctrl", "c"], "delay": 200, "jitter": {"delay_ms": 50, "coord_px": 0, "duration_ms": 0}},
+    {"type": "key", "action": "press", "key": "right", "delay": 100},
+    {"type": "key", "action": "hold", "key": "shift", "duration": 300, "delay": 100, "jitter": {"delay_ms": 80, "coord_px": 0, "duration_ms": 40}},
+    {"type": "key", "action": "combo", "keys": ["ctrl", "v"], "delay": 200},
+    {"type": "key", "action": "press", "key": "enter", "delay": 300},
+    {"type": "mouse", "action": "scroll", "x": null, "y": null, "button": "left", "clicks": 1, "amount": -3, "delay": 200}
+  ]
+}
